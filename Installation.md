@@ -2,7 +2,7 @@ Installation for Aeon Nox 5 is handled within OpenPHT.
 
 * In OpenPHT, Go into Preferences - Appearance, Skin,
 * Click on Skin     OpenPHT
-* You will then be presented with an Option to Select Aeon Nox, Select it
+* You will then be presented with an Option to Select Various Skins, Highlight Aeon Nox, Press OK
 * the Skin will now autodownload and install.
 * It will then prompt "Would you like to switch to this skin?"  - Click Yes.
 

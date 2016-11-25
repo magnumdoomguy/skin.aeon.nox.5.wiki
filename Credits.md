@@ -1,11 +1,25 @@
-* Thanks to @aeronnl, @danichispa and @sebastianklein for the translations
-* Thanks to frodo19 (from the Kodi forums) for the Aeon Nox Genre Icon template (http://forum.kodi.tv/showthread.php?tid=141714)
-* Thanks to TBinfection (from the Kodi forums) for the genre fanart: http://forum.kodi.tv/showthread.php?tid=100532
-* Thanks to BigNoid without whom Aeon Nox wouldn't exist
-* Thanks to MikeSilvo for all his awesome Aeon Nox mods 
-* Thanks to @bkury for the very awesome changes he made to OpenPHT 1.7 that made much of the awesomeness in this update possible
-* Thanks to @kwiboo for his continued hard work in the OpenPHT project
-* Thanks to @newyears1978 for the great icons included in this release
-* And finally...
-* Thanks to @nedthenerd for the new Aeon Nox Logo and all the hard work you put into OpenPHT and Rasplex. You will be greatly missed.
-* Thanks to schimi2k (from the Kodi forums) who has over the years made numerous awesome images for the Aeon Nox variants in the Kodi forums (many of which are in Aeon Nox for OpenPHT). He also recently passed away and will be missed.
+### Credits:
+
+* Bignoid for creating Aeon Nox 5 for Kodi
+* mikesilvo164 for Aeon Nox Silvo
+* kwiboo for all his hardwork on OpenPHT and his help with Aeon Nox
+* bkury for his hardwork on OpenPHT and adding so many cool skinning features to OpenPHT, and for his Night skin which has been a valuable resource for picking apart the OpenPHT skinning engine
+* Steveb for the Fanartlist, BannerInfo and Shiftcase viewtypes
+* Warner306 for the Small Icons viewtype
+* manfeed for the simulated discart, Music mods and Shelf 3D Viewtype
+* SeedyEvil for the Now Playing mod
+* schimi2k (RIP) for media flags
+* Mr. V for the homemenu widgets
+* neurosis13 for the color media flags
+* newyears1978 for the icons he made for Aeon Nox
+* Tgx for fanart from his Black Glass Nova skin
+* Aeon MQ for fanart
+* frodo19 for the Aeon Nox Genre Icon template
+* TBinfection for the Genre fanart
+* Metropolis for some of the OSD options
+* bugatsinho for the Greek translation
+* danichispa for the Spanish translation
+* sebastianklein for the German translation
+* aeronnl and FREAKJAM for the Dutch translation
+* aeronnl, FREAKJAM, nedthenerd, dlanor and dan-the-man for testing
+* Extra special thanks to i/o for his help during the early stages of this project.

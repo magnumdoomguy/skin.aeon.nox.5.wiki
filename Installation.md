@@ -6,6 +6,8 @@ Installation for Aeon Nox 5 is handled within OpenPHT.
 * the Skin will now autodownload and install.
 * It will then prompt "Would you like to switch to this skin?"  - Click Yes.
 
+![](https://raw.githubusercontent.com/wiki/magnumdoomguy/skin.aeon.nox.5/installnox.gif)
+
 Note:
 We suggest you do not attempt to clone the master branch to your openpht folder as the branch
 is in constant development.

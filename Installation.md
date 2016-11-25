@@ -11,3 +11,10 @@ Installation for Aeon Nox 5 is handled within OpenPHT.
 Note:
 We suggest you do not attempt to clone the master branch to your openpht folder as the branch
 is in constant development.
+
+**Installation Locations for troubleshooting**
+
+Windows: C:\Users\USERNAME\AppData\Roaming\OpenPHT\addons
+Mac: ~/Library/Application Support/Plex Home Theater/addons
+Linux: ~/.plexht/addons
+Openelec: /storage/.plexht/addons

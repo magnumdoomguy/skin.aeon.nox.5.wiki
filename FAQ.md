@@ -22,3 +22,8 @@ please post any updates on the Aeon Nox [forum](https://forums.plex.tv/categorie
 
 ### Does Aeon Nox have a vertical home menu option?
 -Yes. Go to Skin Settings -  Home Window - Select 'Main Menu Orientation' and change it to Vertical
+
+***
+
+## Can i reset the skin back to factory defaults?
+-Yes, go into Skin Settings - Advanced - Reset skin option

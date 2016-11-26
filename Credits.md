@@ -1,6 +1,6 @@
 ### Credits:
 
-* Bignoid for creating [Aeon Nox 5 for Kodi](http://kodi.wiki/view/Add-on:Aeon_Nox)
+* [Bignoid](https://github.com/BigNoid/Aeon-Nox) for creating [Aeon Nox 5 for Kodi](http://kodi.wiki/view/Add-on:Aeon_Nox)
 * mikesilvo164 for Aeon Nox Silvo
 * kwiboo for all his hardwork on OpenPHT and his help with Aeon Nox
 * bkury for his hardwork on OpenPHT and adding so many cool skinning features to OpenPHT, and for his Night skin which has been a valuable resource for picking apart the OpenPHT skinning engine

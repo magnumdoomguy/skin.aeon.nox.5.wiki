@@ -10,4 +10,4 @@ To Install
 * You will then be asked 'Do you want to download this addon' - Select Yes
 * the Skin will now autodownload and update to the version listed.
 
-![](https://raw.githubusercontent.com/wiki/magnumdoomguy/skin.aeon.nox.5/installnox.gif)
+![](https://raw.githubusercontent.com/wiki/magnumdoomguy/skin.aeon.nox.5/updatenox.gif)

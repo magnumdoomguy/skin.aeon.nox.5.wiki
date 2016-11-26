@@ -1,0 +1,1 @@
+Released under the Creative Commons Non Commercial-ShareAlike 4.0 International License

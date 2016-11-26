@@ -1,7 +1,7 @@
 Installation and [updates](https://github.com/magnumdoomguy/skin.aeon.nox.5/wiki/Updating) for Aeon Nox 5 is handled within OpenPHT, making the process extremely simple.
 
 * In OpenPHT, Go into - Preferences - Appearance - Skin
-* Click on Skin     OpenPHT
+* Click on 'Skin  -   OpenPHT'
 * Select 'Aeon Nox' Press OK
 * Select 'Yes' to 'Do you want to download this add-on?' - Select Yes
 * Aeon Nox will now download and install - it will atleast several minutes

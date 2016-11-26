@@ -15,7 +15,4 @@ is in constant development.
 
 **Installation Locations for troubleshooting**
 
-Windows: C:\Users\USERNAME\AppData\Roaming\OpenPHT\addons
-Mac: ~/Library/Application Support/Plex Home Theater/addons
-Linux: ~/.plexht/addons
-Openelec: /storage/.plexht/addons
+* Windows: C:\Users\USERNAME\AppData\Roaming\OpenPHT\addons

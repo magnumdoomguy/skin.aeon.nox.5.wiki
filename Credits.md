@@ -1,7 +1,7 @@
 ### Credits:
 
 * [Bignoid](https://github.com/BigNoid/Aeon-Nox) for creating [Aeon Nox 5 for Kodi](http://kodi.wiki/view/Add-on:Aeon_Nox)
-* mikesilvo164 for Aeon Nox Silvo
+* mikesilvo164 for [Aeon Nox SiLVO](http://forum.kodi.tv/showthread.php?tid=210069)
 * [kwiboo](https://github.com/Kwiboo) for all his hardwork on OpenPHT and his help with Aeon Nox
 * [bkury](https://github.com/bkury) for his hardwork on OpenPHT and adding so many cool skinning features to OpenPHT, and for his Night skin which has been a valuable resource for picking apart the OpenPHT skinning engine
 * Steveb for the Fanartlist, BannerInfo and Shiftcase viewtypes

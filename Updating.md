@@ -6,8 +6,8 @@ To Update to the latest version
 
 * In OpenPHT, Go into - Preferences - Appearance - Skin
 * Click on Skin  -  Aeon Nox
-* Select 'Aeon Nox (Update)' - Highlight, Press OK
-* You will then be asked 'Do you want to download this addon' - Select Yes
+* Select 'Aeon Nox (Update)'
+* 'Do you want to download this addon' - Select Yes
 * the Skin will now autodownload and update to the version listed.
 
 ![](https://raw.githubusercontent.com/wiki/magnumdoomguy/skin.aeon.nox.5/updatenox.gif)

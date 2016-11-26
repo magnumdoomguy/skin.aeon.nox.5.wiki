@@ -13,7 +13,7 @@
 * neurosis13 for the color media flags
 * newyears1978 for the icons he made for Aeon Nox
 * Tgx for fanart from his Black Glass Nova skin
-* Aeon MQ for fanart
+* [Aeon MQ](http://forum.kodi.tv/forumdisplay.php?fid=68) for fanart
 * frodo19 for the Aeon Nox Genre Icon template
 * TBinfection for the Genre fanart
 * Metropolis for some of the OSD options

@@ -1,4 +1,4 @@
-Installation and updates for Aeon Nox 5 is handled within OpenPHT, making the process extremely simple.
+Installation and [updates](https://github.com/magnumdoomguy/skin.aeon.nox.5/wiki/Updating) for Aeon Nox 5 is handled within OpenPHT, making the process extremely simple.
 
 * In OpenPHT, Go into - Preferences - Appearance - Skin
 * Click on Skin     OpenPHT

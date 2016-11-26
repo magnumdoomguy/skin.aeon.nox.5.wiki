@@ -25,5 +25,5 @@ please post any updates on the Aeon Nox [forum](https://forums.plex.tv/categorie
 
 ***
 
-## Can i reset the skin back to factory defaults?
+### Can i reset the skin back to factory defaults?
 -Yes, go into Skin Settings - Advanced - Reset skin option

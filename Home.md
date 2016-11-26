@@ -5,7 +5,8 @@ Support forums are located at https://forums.plex.tv/categories/aeon-nox
 ## Getting Started
 
 - [[Installation]]
+- [[Updating]]
 - [[FAQ]]
 - [[Credits]]
-- [[Updating]]
+
 

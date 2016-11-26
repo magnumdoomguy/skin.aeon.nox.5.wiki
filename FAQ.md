@@ -6,7 +6,7 @@ Yes, from OpenPHT/Rasplex 1.7.0 and above - turn Mouse support on in OpenPHT/Ras
 ***
 
 ### Does Aeon Nox 5 work with the old Plex Home Theatre?
--Current versions of Aeon Nox 5 only work with OpenPHT, it is far superior to Plex Home Theatre
+-Current versions of Aeon Nox 5 only work with OpenPHT/Rasplex - it is far superior to Plex Home Theatre
 
 ***
 

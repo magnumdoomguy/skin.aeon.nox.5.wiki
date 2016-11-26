@@ -1,7 +1,11 @@
+### Found a glitch or have a suggestion?
+-Please post on our forums, dont forget to include version of openpht/rasplex, version of skin and any screenshots
+if applicable
 
+***
 
 ### Does Aeon Nox 5 have mouse support?
-Yes, from OpenPHT/Rasplex 1.7.0 and above - turn Mouse support on in OpenPHT/Rasplex Preferences
+-Yes, from OpenPHT/Rasplex 1.7.0 and above - turn Mouse support on in OpenPHT/Rasplex Preferences
 
 ***
 

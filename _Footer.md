@@ -1,1 +1,1 @@
-Released under the Creative Commons Non Commercial-ShareAlike 4.0 International License
+Released under the [Creative Commons Non Commercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)

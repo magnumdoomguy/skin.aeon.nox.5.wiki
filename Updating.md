@@ -1,5 +1,8 @@
 Updates for Aeon Nox will be released via OpenPHT
 
-When a update has been released, a popup will occur on the homescreen
+When a update has been released, a popup will occur on the homescreen to notify you 
 
-put a screenshot etc and how to update
+To Install
+
+
+

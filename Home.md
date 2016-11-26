@@ -2,6 +2,8 @@ Aeon Nox skin for [OpenPHT](https://forums.plex.tv/categories/openpht) & [Rasple
 
 Support forums are located at https://forums.plex.tv/categories/aeon-nox
 
+View all the work been done here https://github.com/magnumdoomguy/skin.aeon.nox.5/commits/master
+
 ## Getting Started
 
 - [[Installation]]

@@ -2,7 +2,7 @@ Updates for Aeon Nox will be released within OpenPHT & Rasplex
 
 When a update has been released, a popup will occur on the homescreen to notify you 
 
-To Install
+To Update to the latest version
 
 * In OpenPHT, Go into - Preferences - Appearance - Skin
 * Click on Skin     Aeon Nox

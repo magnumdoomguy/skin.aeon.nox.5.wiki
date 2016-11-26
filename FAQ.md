@@ -1,5 +1,5 @@
 ### Found a glitch or have a suggestion?
--Please post on our [https://forums.plex.tv/categories/aeon-nox](forums), dont forget to include version of openpht/rasplex, version of skin and any screenshots
+-Please post on our [forums](https://forums.plex.tv/categories/aeon-nox), dont forget to include version of openpht/rasplex, version of skin and any screenshots
 if applicable
 
 ***

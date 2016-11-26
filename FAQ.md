@@ -5,3 +5,6 @@ Does Aeon Nox 5 have mouse support?
 
 Does Aeon Nox 5 work with the old Plex Home Theatre?
 -Current versions of Aeon Nox 5 only work with OpenPHT, it is far superior to Plex Home Theatre
+
+Where can i view and contribute to the language files?
+-These are located on [github](https://github.com/magnumdoomguy/skin.aeon.nox.5/tree/master/language)

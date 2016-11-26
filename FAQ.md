@@ -13,3 +13,8 @@ Yes, from OpenPHT/Rasplex 1.7.0 and above - turn Mouse support on in OpenPHT/Ras
 ### Where can i view and contribute to the language files?
 -Yes, These are located on [github](https://github.com/magnumdoomguy/skin.aeon.nox.5/tree/master/language)
 please post any updates on the Aeon Nox [forum](https://forums.plex.tv/categories/aeon-nox)
+
+***
+
+### Does Aeon Nox have a vertical home menu option?
+-Yes. Go to Skin Settings -  Home Window - Select 'Main Menu Orientation' and change it to Vertical

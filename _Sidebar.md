@@ -1,0 +1,1 @@
+![](https://github.com/magnumdoomguy/skin.aeon.nox.5/blob/master/media/aeon-nox-logo.png)

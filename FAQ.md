@@ -10,7 +10,7 @@ if applicable
 ***
 
 ### Does Aeon Nox 5 work with the old Plex Home Theatre?
--Current versions of Aeon Nox 5 only work with [OpenPHT](https://forums.plex.tv/categories/openpht)/[Rasplex](https://forums.plex.tv/categories/rasplex) - it is far superior to Plex Home Theatre
+-Current versions of Aeon Nox 5 only work with [OpenPHT](https://forums.plex.tv/categories/openpht)/[Rasplex](https://forums.plex.tv/categories/rasplex) - it is far superior to [Plex Home Theatre](https://forums.plex.tv/categories/plex-home-theater) which is now defunct
 
 ***
 

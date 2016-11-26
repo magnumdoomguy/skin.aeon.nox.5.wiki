@@ -1,4 +1,4 @@
-Updates for Aeon Nox will be released via OpenPHT
+Updates for Aeon Nox will be released with OpenPHT & Rasplex
 
 When a update has been released, a popup will occur on the homescreen to notify you 
 

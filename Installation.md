@@ -16,3 +16,4 @@ is in constant development.
 **Installation Locations for troubleshooting**
 
 * Windows: C:\Users\USERNAME\AppData\Roaming\OpenPHT\addons
+* Linux: /.plexht/addons/

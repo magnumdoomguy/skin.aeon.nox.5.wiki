@@ -18,3 +18,4 @@ is in constant development.
 * Windows: C:\Users\USERNAME\AppData\Roaming\OpenPHT\addons
 * Linux: /.plexht/addons/
 * OSX /Users/USERNAME/Library/Application Support/OpenPHT/addons
+* OpenPHT Embedded /storage/.plexht/addons

@@ -5,3 +5,4 @@
 ## * [Updating](https://github.com/magnumdoomguy/skin.aeon.nox.5/wiki/Updating)
 ## * [FAQ](https://github.com/magnumdoomguy/skin.aeon.nox.5/wiki/FAQ)
 ## * [Credits](https://github.com/magnumdoomguy/skin.aeon.nox.5/wiki/Credits)
+## * [Donations](https://github.com/magnumdoomguy/skin.aeon.nox.5/wiki/Donations)

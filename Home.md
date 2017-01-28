@@ -10,5 +10,6 @@ View current work been done [here](https://github.com/magnumdoomguy/skin.aeon.no
 - [[Updating]]
 - [[FAQ]]
 - [[Credits]]
+- [[Donations]]
 
 
